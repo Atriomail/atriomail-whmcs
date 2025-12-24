@@ -1,0 +1,1 @@
+<div id="emailAccount" class="lu-container "><h2>{$customTplVars['emailAccountDescriptionTitle']}</h2><div class="lu-row"></div></div>

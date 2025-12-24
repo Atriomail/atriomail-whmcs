@@ -1,0 +1,22 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-provisioning",
+  "name": "Atriomail",
+  "license": "proprietary",
+  "category": "digitalservices",
+  "description": {
+    "name": "Atriomail",
+    "tagline": "Professional email hosting solution for managing corporate emails in your WHMCS.",
+    "short": "Atriomail managing corporate emails in your WHMCS.",
+    "long": "Professional email hosting provider helping you manage your mail, domains and mailboxes in the cloud. Designed for companies and resellers. Now in your WHMCS."
+  },
+  "logo": {
+    "filename": "atriomail-logo.png"
+  },
+  "authors": [
+    {
+      "name": "Atriomail",
+      "homepage": "https://atriomail.com/"
+    }
+  ]
+}

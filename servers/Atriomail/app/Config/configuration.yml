@@ -1,0 +1,10 @@
+version: "1.0.8"
+systemName: "Atriomail"
+name: "Atriomail"
+description: "Qbomail for WHMCS."
+clientareaName: "Atriomail"
+author: '<a href="http://www.modulesgarden.com" target="_blank">ModulesGarden</a>'
+moduleIcon: "qboxmail-logo"
+ipAddress: "185.97.217.16"
+panelUrl: "https://panel.emailpnl.com"
+webmailUrl: "https://webmail.emailpnl.com"

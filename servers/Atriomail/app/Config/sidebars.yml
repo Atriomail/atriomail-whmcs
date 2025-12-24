@@ -1,0 +1,13 @@
+management:
+  emailAccount:
+    uri: 'clientarea.php?action=productdetails&id={$hostingId}&modop=custom&a=management&mg-page=emailAccount'
+    order: 710
+  emailAlias:
+    order: 720
+    uri: 'clientarea.php?action=productdetails&id={$hostingId}&modop=custom&a=management&mg-page=emailAlias'
+  goToPanel:
+    order: 730
+    uri: 'clientarea.php?action=productdetails&id={$hostingId}&modop=custom&a=management&mg-page=panel'
+  goToWebmail:
+    order: 740
+    uri: 'clientarea.php?action=productdetails&id={$hostingId}&modop=custom&a=management&mg-page=webmail'

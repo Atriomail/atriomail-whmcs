@@ -1,0 +1,39 @@
+{
+  "name": "atriomail/whmcs-module",
+  "description": "Atriomail WHMCS Provisioning Module",
+  "version": "2.1.0",
+  "type": "project",
+  "license": "proprietary",
+  "homepage": "https://atriomail.com",
+  "support": {
+    "email": "support@atriomail.com",
+    "issues": "https://atriomail.com/support"
+  },
+  "authors": [],
+  "require": {
+    "php": ">=7.4.0",
+    "symfony/http-foundation": "^5.4",
+    "symfony/yaml": "^5.4",
+    "symfony/dependency-injection": "^5.4",
+    "symfony/cache": "^5.4",
+    "symfony/polyfill-apcu": "^1.28",
+    "symfony/polyfill-mbstring": "^1.28",
+    "matomo/ini": "^3.0",
+    "monolog/monolog": "^2.9",
+    "algo26-matthias/idna-convert": "^3.2",
+    "adbario/php-dot-notation": "^2.5",
+    "psr/log": "^2.0 || ^3.0",
+    "psr/cache": "^2.0 || ^3.0",
+    "psr/simple-cache": "^2.0 || ^3.0",
+    "psr/container": "^1.1 || ^2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ModulesGarden\\Servers\\Atriomail\\Core\\": "./core",
+      "ModulesGarden\\Servers\\Atriomail\\App\\": "./app"
+    },
+    "files": [
+      "./core/Helper/Functions.php"
+    ]
+  }
+}
